@@ -1,19 +1,19 @@
-# Start here
+# What gets in the way when you create with AI?
 
-Esquisse began with a question a creator should be able to answer before trying another take. How much will this generation cost, and how much of that goes to the studio? We’re building an open-source creative studio where you can see that breakdown and help shape the tools you use.
+Maybe you’ve paid for a second attempt without knowing what went wrong with the first. Maybe a tool you use every day is missing one small feature that would save you an hour. Tell us about the last time that happened. A specific example helps everyone understand what’s worth building.
 
-## How pricing works
+Esquisse is an open-source creative studio shaped by people who make images, video and audio. One of our first goals is to make the price clear before you click *Generate*: what the provider charges, what Esquisse keeps, and whether a failed attempt or a retry costs you anything.
 
-Our goal for the official service is to show the provider cost, the Esquisse fee, any applicable tax and the total before you generate. If a provider bills by the second and the final duration can vary, the quote should say what’s estimated. The receipt should show what you actually paid. The studio fee is how we plan to pay for hosting, maintenance and the people doing the work. The pilot fee is still open for discussion.
+**[Share an experience](https://github.com/EsquisseHQ/studio/discussions)** · [Try the studio](https://esquisse.top/image) · [Find a task](https://github.com/EsquisseHQ/studio/issues)
 
-## Help shape the studio
+## What should a generation cost?
 
-If a price is hard to understand or a tool slows you down, describe what you were trying to do in [Discussions](https://github.com/EsquisseHQ/studio/discussions). A screenshot or a short example helps. To test the prototype, pick up an [issue](https://github.com/EsquisseHQ/studio/issues) or propose a change, start with the [contributing guide](https://github.com/EsquisseHQ/studio/blob/main/CONTRIBUTING.md).
+Say you want to try the same shot three times. Before you spend anything, you should be able to work out whether all three attempts fit your budget. That means showing a total in money, breaking it down into the provider charge, studio fee and any applicable tax, and marking estimates clearly. The quote should also explain what happens to the charge if a generation fails and whether choosing *Retry* starts a new paid attempt.
 
-During Foundation, the founder makes the final calls on pricing, priorities and official releases. For significant proposals, we want to record the decision and its reasons in the public issue so anyone can follow what happened. Read the [manifesto](https://github.com/EsquisseHQ/studio/blob/main/MANIFESTO.md) and [roadmap](https://github.com/EsquisseHQ/studio/blob/main/ROADMAP.md) for the longer view.
+## How ideas become part of the studio
 
-## Open questions
+Anyone can bring an idea to Discussions, describe a workflow or vote for a priority. During Foundation, maintainers weigh that feedback alongside cost and feasibility, then explain significant decisions in the linked issue. If a particular choice goes to a binding community vote, we’ll say so before voting opens.
 
-How should contributors share in the value they create? One option is to agree on a bounty before someone builds a requested feature. Another is to give tool creators a share of sales. Both are proposals. Payment terms would need to be agreed before someone takes on paid work.
+Testing a quote, sharing a confusing result or improving a label can all move the project forward. The [roadmap](https://github.com/EsquisseHQ/studio/blob/main/ROADMAP.md) shows what’s in progress. The [contributing guide](https://github.com/EsquisseHQ/studio/blob/main/CONTRIBUTING.md) explains how to get a change reviewed.
 
-**What information would you want to see before paying for a generation?** [Tell us in Discussions](https://github.com/EsquisseHQ/studio/discussions).
+How Esquisse might support contributors financially is an open question. We welcome ideas from the community.
